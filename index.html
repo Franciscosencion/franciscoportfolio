@@ -1,297 +1,205 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Home</title>
-    <link rel="stylesheet" href="css/main.css">
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
-  </head>
-  <body>
-    <!-- <img src="img/home.jpg" class="img-fluid" alt="Responsive image"> -->
-    <header>
-      <nav class="navbar navbar-expand-lg custom-navbar">
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-          <ul class="navbar-nav navbar_local_links">
-            <!-- <li><a id="home_link" class="nav-link" href="#home_page">Home</a></li> -->
-            <li><a class="nav-link" href="#about_me_page">About Me</a></li>
-            <li><a class="nav-link" href="#projects_page">Projects</a></li>
-			<li><a class="nav-link" href="./resume/francisco_sencion.pdf">Resume</a></li>
-          </ul>
-          <ul class="navbar-nav">
-            <div class="sociallinks">
-              <li class="nav-item">
-                <a  href="https://www.linkedin.com/in/francisco-sencion-939187107/" >
-					<svg id="linkedin_icon"></svg>
-                </a>
-              </li>
-              <li class="nav-item">
-                <a  href="https://github.com/Franciscosencion">
-					<svg id="github_icon"></svg>
-                </a>
-              </li>
-            </div>
-          </ul>
-        </div>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Francisco Sencion, network engineer</title>
+  <meta name="description" content="Francisco Sencion is a network engineer with over 10 years of experience designing, deploying and operating networks. Publications on EVPN multicast and data center design, and netlab, an open lab platform.">
+  <meta property="og:title" content="Francisco Sencion, network engineer">
+  <meta property="og:description" content="Publications on EVPN multicast and data center design, and netlab, a lab platform for Arista cEOS.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#FFC91F">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
 
-      </nav>
-      </header>
+<div class="top">
+  <header class="wrap bar">
+    <a class="name" href="#main">Francisco Sencion</a>
+    <nav aria-label="Main">
+      <a href="#publications">Publications</a>
+      <a href="#netlab">netlab</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="resume/francisco-sencion-resume.pdf">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-	  <br>
-      <!-- body -->
-      <div class="introduction_section">
-        <!-- <section id="home_page">
-          <h1>home section</h1>
-        </section> -->
-
-        <section id="about_me_page">
-			  <div class="container">
-				<section class="introduction">
-					<h3>About me</h3>
-					<p>
-						My name is <strong>Francisco Sencion</strong> and I am a self-taught <strong>Network Engineer</strong> & <strong>Software developer</strong> that's passionate about technology in general.  
-						I have devoted most of my professional career to IT Operations, Networking and in recent years to software development. 
-						Below are some of the things i love to do in my free time:
-					</p>
-					<div class="hobits_icons" >
-						<table>
-							<thead>
-								<th><svg id="family"></svg></th>
-								<th><svg id="studying"></svg></th>
-								<th><svg id="workout"></svg></th>
-								<th><svg id="friends"></svg></th>
-								<th><svg id="games"></svg></th>
-							</thead>
-							<tr>
-								<td>Family time</td>
-								<td>Studying</td>
-								<td>Workout</td>
-								<td>Socializing</td>
-								<td>Video Games</td>
-							</tr>
-						</table>
-		<!-- 				<ul>
-							<li><svg id="family"></svg>Family</li>
-							<li><svg id="studying"></svg>Studying</li>
-							<li><svg id="workout"></svg>Workout</li>
-							<li><svg id="friends"></svg>Socializing</li>
-							<li><svg id="games"></svg>Playing games</li>
-						</ul> -->
-					</div>
-				</section>
-			</div>
-		</div>
-		<div class="skills_section">
-			<section id="about_me_page">
-			
-			<div class="container">
-			<!-- <div class=""><img id="skill_image" src="img/know.png"></div> -->
-			<section class="myskills_section">
-				
-				<div class="skills" >
-					
-					<h3>Technical Skills <img id="skill_image" src="img/skills.png"></h3>
-<!-- 					<div class="row">
-						<div class="col">
-							
-						</div>
-					</div> -->
-					<ul class="skills_title_block">
-						<div class="row">
-							<div class="col">
-							<li class="skill_title"><h5>Management</h5>
-								<div class="flex_container">
-									<ul>
-										<li class="skill_items">IT Service Management</li>
-										<li class="skill_items">Project Management</li>
-									</ul>
-								</div>
-							</li>
-							</div>
-							<div class="col-8">
-							<li class="skill_title"><h5>Networking</h5>
-								<div class="flex_container">
-								<ul>
-									<li class="skill_items">Design</li>
-									<li class="skill_items">Deployment </li>
-									<li class="skill_items">Administration </li>
-									<li class="skill_items">Automation</li>
-									<li class="skill_items">Forensics</li>
-									<li class="skill_items">TCP/IP</li>
-									<li class="skill_items">IPSec</li>
-									<li class="skill_items">DMVPN</li>
-									<li class="skill_items">GETVPN</li>
-									<li class="skill_items">SSL</li>
-									<li class="skill_items">TLS</li>
-									<li class="skill_items">BGP</li>
-									<li class="skill_items">OSPF</li>
-									<li class="skill_items">EIGRP</li>
-									<li class="skill_items">MPLS</li>
-									<li class="skill_items">OTV</li>
-									<li class="skill_items">VXLAN</li>
-									<li class="skill_items">IPAM</li>
-									<li class="skill_items">Ethernet</li>							
-								</ul>
-								</div>
-							</li>
-							</div>
-						</div>
-						<div class="row">
-							<div class="col">
-								<li class="skill_title"><h5>Cloud Computing</h5>
-									<div class="flex_container">
-										<ul>
-											<li class="skill_items">AWS</li>
-											<li class="skill_items">SaaS</li>
-											<li class="skill_items">PaaS</li>
-											<li class="skill_items">IaaS</li>
-										</ul>
-									</div>
-								</li>	
-							</div>
-							<div class="col-8">
-								<li class="skill_title"><h5>Configuration Management Tools</h5>
-									<div class="flex_container">
-										<ul>
-											<li class="skill_items">Ansible</li>
-											<li class="skill_items">HP Network Automation</li>
-										</ul>
-									</div>
-								</li>
-							</div>
-						</div>
-						<div class="row">
-							<div class="col">
-								<li class="skill_title"><h5>Load Balancer</h5>
-									<div class="flex_container">
-										<ul>
-											<li class="skill_items">F5 BIGIP LTM</li>
-											<li class="skill_items">AWS ELB</li>
-										</ul>
-									</div>
-								</li>
-							</div>
-							<div class="col-8">
-								<li class="skill_title"><h5>Programming Languages</h5>
-									<div class="flex_container">
-										<ul>
-											<li class="skill_items">Python</li>
-											<li class="skill_items">JavaScript</li>
-										</ul>
-									</div>
-								</li>
-							</div>
-						</div>
-						<div class="row">
-							<div class="col">
-								<li class="skill_title"><h5>Web Technologies</h5>
-									<div class="flex_container">
-										<ul>
-											<li class="skill_items">Django</li>
-											<li class="skill_items">HTML</li>
-											<li class="skill_items">CSS</li>
-										</ul>
-									</div>
-								</li>
-							</div>
-							<div class="col-8">
-								<li class="skill_title"><h5>Databse Management Systems</h5>
-									<div class="flex_container">
-										<ul>
-											<li class="skill_items">MySQL</li>
-											<li class="skill_items">PostgreSQL</li>
-											<li class="skill_items">SQLITE</li>
-											<li class="skill_items">SQL Server</li>
-										</ul>
-									</div>
-								</li>
-							</div>
-						</div>
-						<div class="row">
-							<div class="col">
-								<li class="skill_title"><h5>Deployment Tools</h5>
-									<div class="flex_container">
-										<ul>
-											<li class="skill_items">SCCM</li>
-											<li class="skill_items">Altiris Deployement</li>
-										</ul>
-									</div>
-								</li>
-							</div>
-							<div class="col-8">
-								<li class="skill_title"><h5>Operating Systems</h5>
-									<div class="flex_container">
-										<ul>
-											<li class="skill_items">Windows Server 2K8</li>
-											<li class="skill_items">Windows Server 2K12R2</li>
-											<li class="skill_items">Ubuntu Linux</li>
-										</ul>
-									</div>
-								</li>
-							</div>
-						</div>
-					</ul>
-				
-				</div>
-			</section>
-		  </div>	
-        </section>
-
-
-
-<!--         <section id="projects_page">
-          <h1>projects</h1>
-        </section>   -->    
+  <section class="wrap hero" id="main" tabindex="-1">
+    <div class="hero-text">
+      <h1>Over 10 years designing, deploying and operating networks.</h1>
+      <p>I'm a network engineer. Most recently I've been working in the TAC of a networking vendor, as a Global Technical Leader. I also write about EVPN, multicast and data center design, and build the labs behind the articles.</p>
+      <p class="try">Try it: this is the fabric from my <a href="https://www.linkedin.com/pulse/layer-2-evpn-multicast-modern-data-center-vxlan-fabric-sencion-cbjgf/">Layer 2 EVPN multicast article</a>. Select a link or a switch to take it down.</p>
+    </div>
+    <div class="fabric">
+      <svg id="fabric" viewBox="0 0 520 420" role="group" aria-label="Spine-leaf fabric with two spines, four leaves, a source and a receiver"></svg>
+      <div class="fabric-foot">
+        <p id="fabric-status" role="status"></p>
+        <button type="button" id="fabric-reset" hidden>Restore all</button>
       </div>
-	  <!-- Experience section -->
+      <noscript><p>The fabric diagram needs JavaScript.</p></noscript>
+    </div>
+  </section>
+</div>
 
-	<div class="experience_section">
-		<section id="projects_page">
-		<div class="container">
-			<section class="projects_autonetweb">
-			<h3>Projects</h3>
-				<div class="row">
-					<div class="col">
-						<h2><a href="https://github.com/Franciscosencion/AutoNetWebPublic" target="blank">AutoNetWeb</a></h2>
-						<p>A network automation and configuration management web application to help manage configurations and automate network related tasks.</p>
-						<h4>Technology</h4>
-						<p>AutoNetWeb uses Bootstrap4 for a mobile-first layout, with JavaScript for page manipulation. On the backend a Django & Python to interact with the dabase and network devices.</p>
-					</div>
-					<div class="col-lg-8">
-						 <img id="autonetimg" src="img/autonetweb.png">
-				   </div>
+<main>
+  <section class="wrap" id="publications">
+    <h2>Publications</h2>
 
-				</div>
-				<div class="row">
-					<div class="col-8">
-						<svg id="python_icon"></svg>
-						<svg id="django_icon"></svg>
-						<svg id="javascript_icon"></svg>
-						<svg id="bootstrap_icon"></svg>
-					</div>
-				</div>
-			
-			</section>
-				<div class="" style=" margin:20px; text-align: center;">
-					<a id="view-btn" class="custom-btn btn-launch" href="https://github.com/Franciscosencion/AutoNetWebPublic" target="blank">View</a>
-				</div>	
-	  </div>	
-	</section>
+    <article class="pub">
+      <h3>Data Center Network Design: Design Method, Principles, Naming and Automation</h3>
+      <div>
+        <p>Designing a fabric for organizations that are not hyperscalers, from requirements to capacity, failure analysis and automation. The companion repository has a calculator for every equation in the article and an Ansible example that builds the same fabric in Dublin and San Jose.</p>
+        <p class="links">
+          <a href="https://www.linkedin.com/pulse/data-center-network-design-method-principles-naming-francisco-sencion-vsqgf/">Read the article</a>
+          <a href="https://github.com/Franciscosencion/network-infrastructure-design">Calculator and Ansible code</a>
+        </p>
+      </div>
+    </article>
 
+    <article class="pub">
+      <h3>Layer 2 EVPN Multicast in Modern Data Center VXLAN Fabric</h3>
+      <div>
+        <p>How multicast crosses a VXLAN fabric when sources and receivers are multihomed to all-active leaf pairs, worked through on an Arista cEOS lab. The same lab ships with netlab, so you can run it yourself.</p>
+        <p class="links">
+          <a href="https://www.linkedin.com/pulse/layer-2-evpn-multicast-modern-data-center-vxlan-fabric-sencion-cbjgf/">Read the article</a>
+          <a href="https://github.com/Franciscosencion/netlab/tree/main/examples/evpnmcast">Lab files</a>
+        </p>
+      </div>
+    </article>
+
+    <article class="pub">
+      <h3>Layer 3 EVPN Multicast in Modern Data Center VXLAN Fabrics</h3>
+      <div>
+        <p>The continuation of the Layer 2 article: multicast between subnets, first through an external router and then inside the fabric with optimized inter-subnet multicast (OISM, RFC 9625).</p>
+        <p class="links">
+          <a href="https://www.linkedin.com/pulse/layer-3-evpn-multicast-modern-data-center-vxlan-fabrics-sencion-xt9lf/">Read the article</a>
+          <a href="https://github.com/Franciscosencion/netlab/tree/main/examples/evpnoism">Lab files</a>
+        </p>
+      </div>
+    </article>
+  </section>
+
+  <section class="netlab" id="netlab">
+    <div class="wrap">
+      <div class="netlab-head">
+        <h2>netlab</h2>
+        <div>
+          <p class="lead">Draw a network, declare what it should do, and get a running lab of Arista cEOS switches and Linux hosts on Kubernetes.</p>
+          <p class="links">
+            <a class="button" href="https://github.com/Franciscosencion/netlab">View netlab on GitHub</a>
+            <a href="https://github.com/Franciscosencion/netlab/blob/main/docs/INSTALL.md">Install guide</a>
+            <a href="https://github.com/Franciscosencion/netlab/blob/main/docs/ARCHITECTURE.md">Architecture</a>
+          </p>
+        </div>
+      </div>
+
+      <figure>
+        <img src="img/netlab-topology.png" width="1440" height="780" loading="lazy" alt="netlab's Topology tab: two spines, two leaves and three hosts on the left, a terminal on leaf1 showing two established EVPN sessions on the right">
+        <figcaption>The topology view, with a terminal open on a leaf. Screenshot from the simulated runtime.</figcaption>
+      </figure>
+
+      <div class="code-pair">
+        <div>
+          <h3>You write the intent</h3>
+<pre tabindex="0"><code>multicast:
+  l2:
+    underlay_pool: 232.1.1.0/24
+tenants:
+  - name: VRF10
+    l3vni: 10
+    networks:
+      - {name: vlan10, vlan: 10, l2vni: 10010,
+         prefix: 10.10.10.0/24, gateway: 10.10.10.1}</code></pre>
+        </div>
+        <div>
+          <h3>netlab writes the config</h3>
+<pre tabindex="0"><code>interface Vxlan1
+   vxlan source-interface Loopback1
+   vxlan udp-port 4789
+   vxlan vlan 10 vni 10010
+   vxlan vrf VRF10 vni 10
+   vxlan vlan 10 multicast group 232.1.1.10
+!
+interface Vlan10
+   vrf VRF10
+   ip address virtual 10.10.10.1/24</code></pre>
+        </div>
+      </div>
+      <p class="after-code">Excerpts from the <a href="https://github.com/Franciscosencion/netlab/tree/main/examples/evpnmcast">evpnmcast example</a>. netlab also allocates the addresses and AS numbers, and covers EVPN multihoming, MLAG, Layer 3 multicast (OISM), and branch and campus sites.</p>
+    </div>
+  </section>
+
+  <section class="wrap" id="skills">
+    <h2>Skills</h2>
+    <p class="intro">Where I have public work that shows a skill, it is linked.</p>
+    <dl class="skills">
+      <div>
+        <dt>Data center fabrics</dt>
+        <dd>EVPN-VXLAN, spine-leaf design, eBGP underlays, EVPN multihoming, MLAG, capacity and failure analysis</dd>
+        <dd class="proof"><a href="https://www.linkedin.com/pulse/data-center-network-design-method-principles-naming-francisco-sencion-vsqgf/">Data center design article</a><a href="https://github.com/Franciscosencion/netlab/tree/main/examples/evpnmix">MLAG and multihoming lab</a></dd>
+      </div>
+      <div>
+        <dt>Multicast</dt>
+        <dd>Layer 2 EVPN multicast, OISM, PIM sparse mode and SSM, IGMP snooping</dd>
+        <dd class="proof"><a href="https://www.linkedin.com/pulse/layer-2-evpn-multicast-modern-data-center-vxlan-fabric-sencion-cbjgf/">Layer 2 article</a><a href="https://www.linkedin.com/pulse/layer-3-evpn-multicast-modern-data-center-vxlan-fabrics-sencion-xt9lf/">Layer 3 article</a></dd>
+      </div>
+      <div>
+        <dt>Routing, WAN and campus</dt>
+        <dd>BGP, OSPF, EIGRP, MPLS L3VPN, MPLS TE, SD-WAN, DMVPN, GETVPN, IPsec, VRRP</dd>
+        <dd class="proof"><a href="https://github.com/Franciscosencion/netlab/tree/main/examples/campus-iedub01">Campus lab</a><a href="https://github.com/Franciscosencion/netlab/tree/main/examples/branch-ieork01">Branch lab</a></dd>
+      </div>
+      <div>
+        <dt>Network automation</dt>
+        <dd>Ansible, Python, Jinja2 templates, source of truth validation, drift checks, NETCONF, REST APIs</dd>
+        <dd class="proof"><a href="https://github.com/Franciscosencion/network-infrastructure-design/tree/main/automation">Fabric as code</a></dd>
+      </div>
+      <div>
+        <dt>Labs and platforms</dt>
+        <dd>Arista EOS and cEOS, Cisco, Juniper Junos, containerlab, Clabernetes, Kubernetes, Docker, Linux</dd>
+        <dd class="proof"><a href="#netlab">netlab</a></dd>
+      </div>
+      <div>
+        <dt>Software</dt>
+        <dd>Python, JavaScript, Django, HTML, CSS, PostgreSQL, MySQL</dd>
+        <dd class="proof"><a href="https://github.com/Franciscosencion/netlab/tree/main/netlab">netlab source</a></dd>
+      </div>
+      <div>
+        <dt>Cloud and load balancing</dt>
+        <dd>AWS, F5 BIG-IP LTM</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="wrap" id="experience">
+    <h2>Experience</h2>
+    <ol class="jobs">
+      <li><h3>Arista Networks</h3><p>February 2022 to present. Global Technical Leader since January 2026, a global TAC escalation point for the most critical customer issues. Before that, EMEA Technical Leader, Senior Technical Solutions Engineer and Technical Solutions Engineer.</p></li>
+      <li><h3>Concentrix</h3><p>October 2018 to December 2021. Senior Network Engineer on the global network: design, deployment, operation and automation with Python.</p></li>
+      <li><h3>Convergys</h3><p>April 2015 to October 2018. Global Network Engineer, after starting as Computer Services Coordinator. Built an automation tool that saved around 960 staff hours per month.</p></li>
+      <li><h3>Stream Global Services</h3><p>October 2012 to April 2015. Senior Technician, IT Operations.</p></li>
+      <li><h3>Independent IT consultant</h3><p>January 2009 to January 2014. Designed and deployed networks for customers, small to large.</p></li>
+      <li><h3>Education</h3><p>Universidad Dominicana O&amp;M: Master's in Systems Engineering Management, postgraduate degree in Software Engineering, and Bachelor's in Computer and Systems Engineering.</p></li>
+      <li><h3>Certifications</h3><p>CCNP Enterprise, Cisco Certified Specialist – Enterprise Core, CCNP Routing and Switching, JNCIA-Junos, CCNA Security.</p></li>
+    </ol>
+    <p class="outside">I work in English and Spanish. Away from networks: family, the gym, video games, and studying the next thing.</p>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Talk to me about networks</h2>
+    <p class="links">
+      <a class="button" href="https://www.linkedin.com/in/francisco-sencion-939187107/">Message me on LinkedIn</a>
+      <a href="resume/francisco-sencion-resume.pdf">Resume (PDF)</a>
+      <a href="https://github.com/Franciscosencion">GitHub</a>
+    </p>
   </div>
-    <section class="footer_section">
-      <footer>
-		<div class="footer_items">
-			<p>© 2017 Francisco Sencion.  </p>
-		</div>
-	  </footer>
-    </section>
-  </body>
-  
-  <script src="js/main.js"></script>
-  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
-<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+</footer>
+<script src="js/main.js"></script>
+</body>
 </html>
