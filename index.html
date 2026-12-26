@@ -112,25 +112,27 @@
 tenants:
   - name: VRF10
     l3vni: 10
+    multicast:
+      loopback_pool: 10.255.10.0/27
     networks:
       - {name: vlan10, vlan: 10, l2vni: 10010,
          prefix: 10.10.10.0/24, gateway: 10.10.10.1}</code></pre>
         </div>
         <div>
           <h3>intentlab writes the config</h3>
-<pre tabindex="0"><code>interface Vxlan1
-   vxlan source-interface Loopback1
-   vxlan udp-port 4789
+<pre tabindex="0"><code>interface Loopback10
+   vrf VRF10
+   ip address 10.255.10.3/32
+!
+interface Vxlan1
    vxlan vlan 10 vni 10010
-   vxlan vrf VRF10 vni 10
    vxlan vlan 10 multicast group 232.1.1.10
 !
-interface Vlan10
-   vrf VRF10
-   ip address virtual 10.10.10.1/24</code></pre>
+ip igmp snooping vlan 10 querier
+ip igmp snooping vlan 10 querier address 10.255.10.3</code></pre>
         </div>
       </div>
-      <p class="after-code">Excerpts from the <a href="https://github.com/Franciscosencion/intentlab/tree/main/examples/evpnmcast">evpnmcast example</a>. intentlab also allocates the addresses and AS numbers, and covers EVPN multihoming, MLAG, Layer 3 multicast (OISM), and branch and campus sites.</p>
+      <p class="after-code">Excerpts from the <a href="https://github.com/Franciscosencion/intentlab/tree/main/examples/evpnmcast">evpnmcast example</a>, config from leaf lf01. intentlab also allocates the addresses and AS numbers, and covers EVPN multihoming, MLAG, Layer 3 multicast (OISM), and branch and campus sites.</p>
     </div>
   </section>
 
