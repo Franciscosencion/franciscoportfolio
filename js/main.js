@@ -1,4 +1,4 @@
-// Live fabric: the evpnmcast lab from netlab, reduced to one flow from source to receiver.
+// Live fabric: the evpnmcast lab from intentlab, reduced to one flow from source to receiver.
 // Traffic only takes leaf-spine-leaf paths, as it would with one AS number on both spines.
 (function () {
   const svg = document.getElementById("fabric");

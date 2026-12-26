@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Francisco Sencion, network engineer</title>
-  <meta name="description" content="Francisco Sencion is a network engineer with over 10 years of experience designing, deploying and operating networks. Publications on EVPN multicast and data center design, and netlab, an open lab platform.">
+  <meta name="description" content="Francisco Sencion is a network engineer with over 10 years of experience designing, deploying and operating networks. Publications on EVPN multicast and data center design, and intentlab, an open lab platform.">
   <meta property="og:title" content="Francisco Sencion, network engineer">
-  <meta property="og:description" content="Publications on EVPN multicast and data center design, and netlab, a lab platform for Arista cEOS.">
+  <meta property="og:description" content="Publications on EVPN multicast and data center design, and intentlab, a lab platform for Arista cEOS.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#FFC91F">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
@@ -21,7 +21,7 @@
     <a class="name" href="#main">Francisco Sencion</a>
     <nav aria-label="Main">
       <a href="#publications">Publications</a>
-      <a href="#netlab">netlab</a>
+      <a href="#intentlab">intentlab</a>
       <a href="#skills">Skills</a>
       <a href="#experience">Experience</a>
       <a href="resume/francisco-sencion-resume.pdf">Resume</a>
@@ -64,10 +64,10 @@
     <article class="pub">
       <h3>Layer 2 EVPN Multicast in Modern Data Center VXLAN Fabric</h3>
       <div>
-        <p>How multicast crosses a VXLAN fabric when sources and receivers are multihomed to all-active leaf pairs, worked through on an Arista cEOS lab. The same lab ships with netlab, so you can run it yourself.</p>
+        <p>How multicast crosses a VXLAN fabric when sources and receivers are multihomed to all-active leaf pairs, worked through on an Arista cEOS lab. The same lab ships with intentlab, so you can run it yourself.</p>
         <p class="links">
           <a href="https://www.linkedin.com/pulse/layer-2-evpn-multicast-modern-data-center-vxlan-fabric-sencion-cbjgf/">Read the article</a>
-          <a href="https://github.com/Franciscosencion/netlab/tree/main/examples/evpnmcast">Lab files</a>
+          <a href="https://github.com/Franciscosencion/intentlab/tree/main/examples/evpnmcast">Lab files</a>
         </p>
       </div>
     </article>
@@ -78,28 +78,28 @@
         <p>The continuation of the Layer 2 article: multicast between subnets, first through an external router and then inside the fabric with optimized inter-subnet multicast (OISM, RFC 9625).</p>
         <p class="links">
           <a href="https://www.linkedin.com/pulse/layer-3-evpn-multicast-modern-data-center-vxlan-fabrics-sencion-xt9lf/">Read the article</a>
-          <a href="https://github.com/Franciscosencion/netlab/tree/main/examples/evpnoism">Lab files</a>
+          <a href="https://github.com/Franciscosencion/intentlab/tree/main/examples/evpnoism">Lab files</a>
         </p>
       </div>
     </article>
   </section>
 
-  <section class="netlab" id="netlab">
+  <section class="intentlab" id="intentlab">
     <div class="wrap">
-      <div class="netlab-head">
-        <h2>netlab</h2>
+      <div class="intentlab-head">
+        <h2>intentlab</h2>
         <div>
           <p class="lead">Draw a network, declare what it should do, and get a running lab of Arista cEOS switches and Linux hosts on Kubernetes.</p>
           <p class="links">
-            <a class="button" href="https://github.com/Franciscosencion/netlab">View netlab on GitHub</a>
-            <a href="https://github.com/Franciscosencion/netlab/blob/main/docs/INSTALL.md">Install guide</a>
-            <a href="https://github.com/Franciscosencion/netlab/blob/main/docs/ARCHITECTURE.md">Architecture</a>
+            <a class="button" href="https://github.com/Franciscosencion/intentlab">View intentlab on GitHub</a>
+            <a href="https://github.com/Franciscosencion/intentlab/blob/main/docs/INSTALL.md">Install guide</a>
+            <a href="https://github.com/Franciscosencion/intentlab/blob/main/docs/ARCHITECTURE.md">Architecture</a>
           </p>
         </div>
       </div>
 
       <figure>
-        <img src="img/netlab-topology.png" width="1440" height="780" loading="lazy" alt="netlab's Topology tab: two spines, two leaves and three hosts on the left, a terminal on leaf1 showing two established EVPN sessions on the right">
+        <img src="img/intentlab-topology.png" width="1440" height="780" loading="lazy" alt="intentlab's Topology tab: two spines, two leaves and three hosts on the left, a terminal on leaf1 showing two established EVPN sessions on the right">
         <figcaption>The topology view, with a terminal open on a leaf. Screenshot from the simulated runtime.</figcaption>
       </figure>
 
@@ -117,7 +117,7 @@ tenants:
          prefix: 10.10.10.0/24, gateway: 10.10.10.1}</code></pre>
         </div>
         <div>
-          <h3>netlab writes the config</h3>
+          <h3>intentlab writes the config</h3>
 <pre tabindex="0"><code>interface Vxlan1
    vxlan source-interface Loopback1
    vxlan udp-port 4789
@@ -130,7 +130,7 @@ interface Vlan10
    ip address virtual 10.10.10.1/24</code></pre>
         </div>
       </div>
-      <p class="after-code">Excerpts from the <a href="https://github.com/Franciscosencion/netlab/tree/main/examples/evpnmcast">evpnmcast example</a>. netlab also allocates the addresses and AS numbers, and covers EVPN multihoming, MLAG, Layer 3 multicast (OISM), and branch and campus sites.</p>
+      <p class="after-code">Excerpts from the <a href="https://github.com/Franciscosencion/intentlab/tree/main/examples/evpnmcast">evpnmcast example</a>. intentlab also allocates the addresses and AS numbers, and covers EVPN multihoming, MLAG, Layer 3 multicast (OISM), and branch and campus sites.</p>
     </div>
   </section>
 
@@ -141,7 +141,7 @@ interface Vlan10
       <div>
         <dt>Data center fabrics</dt>
         <dd>EVPN-VXLAN, spine-leaf design, eBGP underlays, EVPN multihoming, MLAG, capacity and failure analysis</dd>
-        <dd class="proof"><a href="https://www.linkedin.com/pulse/data-center-network-design-method-principles-naming-francisco-sencion-vsqgf/">Data center design article</a><a href="https://github.com/Franciscosencion/netlab/tree/main/examples/evpnmix">MLAG and multihoming lab</a></dd>
+        <dd class="proof"><a href="https://www.linkedin.com/pulse/data-center-network-design-method-principles-naming-francisco-sencion-vsqgf/">Data center design article</a><a href="https://github.com/Franciscosencion/intentlab/tree/main/examples/evpnmix">MLAG and multihoming lab</a></dd>
       </div>
       <div>
         <dt>Multicast</dt>
@@ -151,7 +151,7 @@ interface Vlan10
       <div>
         <dt>Routing, WAN and campus</dt>
         <dd>BGP, OSPF, EIGRP, MPLS L3VPN, MPLS TE, SD-WAN, DMVPN, GETVPN, IPsec, VRRP</dd>
-        <dd class="proof"><a href="https://github.com/Franciscosencion/netlab/tree/main/examples/campus-iedub01">Campus lab</a><a href="https://github.com/Franciscosencion/netlab/tree/main/examples/branch-ieork01">Branch lab</a></dd>
+        <dd class="proof"><a href="https://github.com/Franciscosencion/intentlab/tree/main/examples/campus-iedub01">Campus lab</a><a href="https://github.com/Franciscosencion/intentlab/tree/main/examples/branch-ieork01">Branch lab</a></dd>
       </div>
       <div>
         <dt>Network automation</dt>
@@ -161,12 +161,12 @@ interface Vlan10
       <div>
         <dt>Labs and platforms</dt>
         <dd>Arista EOS and cEOS, Cisco, Juniper Junos, containerlab, Clabernetes, Kubernetes, Docker, Linux</dd>
-        <dd class="proof"><a href="#netlab">netlab</a></dd>
+        <dd class="proof"><a href="#intentlab">intentlab</a></dd>
       </div>
       <div>
         <dt>Software</dt>
         <dd>Python, JavaScript, Django, HTML, CSS, PostgreSQL, MySQL</dd>
-        <dd class="proof"><a href="https://github.com/Franciscosencion/netlab/tree/main/netlab">netlab source</a></dd>
+        <dd class="proof"><a href="https://github.com/Franciscosencion/intentlab/tree/main/intentlab">intentlab source</a></dd>
       </div>
       <div>
         <dt>Cloud and load balancing</dt>

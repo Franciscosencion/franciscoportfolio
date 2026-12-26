@@ -93,11 +93,11 @@ main > section { padding-block: 5rem; }
 .pub h3 { font-size: 1.5rem; line-height: 1.22; }
 .pub:last-child { padding-bottom: 0; }
 
-.netlab { background: var(--mist); }
-.netlab-head { display: grid; grid-template-columns: 5fr 6fr; gap: 1rem 3.5rem; margin-bottom: 2.75rem; }
-.netlab-head h2 { font-size: clamp(2.6rem, 6vw, 4.5rem); line-height: .9; }
+.intentlab { background: var(--mist); }
+.intentlab-head { display: grid; grid-template-columns: 5fr 6fr; gap: 1rem 3.5rem; margin-bottom: 2.75rem; }
+.intentlab-head h2 { font-size: clamp(2.6rem, 6vw, 4.5rem); line-height: .9; }
 .lead { font-size: 1.3rem; line-height: 1.42; }
-.netlab img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); }
+.intentlab img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); }
 figcaption, .after-code { color: var(--soft); margin-top: .8rem; }
 .after-code { max-width: 44rem; margin-top: 1.25rem; }
 .code-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 3rem; }
@@ -123,7 +123,7 @@ code { font: inherit; }
 footer { background: var(--yellow); padding-block: 3.5rem; }
 
 @media (max-width: 56rem) {
-  .hero, .pub, .netlab-head, .code-pair { grid-template-columns: minmax(0, 1fr); }
+  .hero, .pub, .intentlab-head, .code-pair { grid-template-columns: minmax(0, 1fr); }
   .hero { gap: 2.25rem; padding-block: 1.5rem 2.5rem; }
   .fabric { max-width: 34rem; }
   main > section { padding-block: 3.5rem; }
