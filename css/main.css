@@ -121,7 +121,7 @@ code { font: inherit; }
 .jobs p { grid-column: 2 / -1; max-width: 44rem; }
 .outside { margin-top: 1.75rem; max-width: 44rem; }
 
-#certifications { padding-top: 0; }
+#education, #certifications { padding-top: 0; }
 #certifications h2 { margin-bottom: 2rem; }
 .certs { width: 100%; border-collapse: collapse; text-align: left; }
 .certs th, .certs td { padding: .85rem 2.5rem .85rem 0; border-top: 1px solid var(--rule); vertical-align: top; font-weight: 400; }
