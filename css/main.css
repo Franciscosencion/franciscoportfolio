@@ -121,6 +121,31 @@ code { font: inherit; }
 .jobs p { grid-column: 2 / -1; max-width: 44rem; }
 .outside { margin-top: 1.75rem; max-width: 44rem; }
 
+#certifications { padding-top: 0; }
+#certifications h2 { margin-bottom: 2rem; }
+.certs { width: 100%; border-collapse: collapse; text-align: left; }
+.certs th, .certs td { padding: .85rem 2.5rem .85rem 0; border-top: 1px solid var(--rule); vertical-align: top; font-weight: 400; }
+.certs th:last-child, .certs td:last-child { padding-right: 0; white-space: nowrap; }
+.certs thead th { border-top: 0; color: var(--soft); padding-block: 0 .6rem; }
+.certs tbody th { font-weight: 650; }
+.certs th > span:not(.cert) { display: block; font-weight: 400; }
+.certs td { padding-top: 1.87rem; }
+.cert { display: inline-flex; align-items: center; gap: .9rem; min-height: 60px; margin: .2rem 2rem .2rem 0; vertical-align: middle; }
+.certs th > span:not(.cert) .cert { display: flex; }
+.cert img { flex: none; width: 60px; height: 60px; object-fit: contain; }
+.cert.no-badge { padding-left: calc(60px + .9rem); }
+.certs .valid td:last-child { font-weight: 650; }
+.certs .valid td:last-child::before { content: ""; display: inline-block; width: .7em; height: .7em; margin-right: .5em; border-radius: 50%; background: var(--violet); }
+@media (max-width: 40rem) {
+  .certs thead { position: absolute; clip-path: inset(50%); }
+  .certs tr { display: block; padding-block: .85rem; border-top: 1px solid var(--rule); }
+  .certs th, .certs td { display: inline-block; border: 0; padding: 0 1rem 0 0; }
+  .certs tbody th { display: block; padding-right: 0; }
+  .certs tr { padding-left: calc(60px + .9rem); }
+  .cert { display: flex; margin: 0 0 .4rem calc(-60px - .9rem); }
+  .cert.no-badge { min-height: 0; }
+}
+
 footer { background: var(--yellow); padding-block: 3.5rem; }
 
 @media (max-width: 56rem) {
