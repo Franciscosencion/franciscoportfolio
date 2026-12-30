@@ -25,11 +25,11 @@ body {
   -webkit-text-size-adjust: 100%;
 }
 .wrap { width: min(100% - 2.5rem, 72rem); margin-inline: auto; }
-h1, h2, h3, p, dl, dd, ol, figure, pre { margin: 0; }
+h1, h2, h3, h4, p, dl, dd, ol, figure, pre { margin: 0; }
 h1, h2 { font-stretch: 118%; font-weight: 750; letter-spacing: -.02em; text-wrap: balance; }
 h1 { font-size: clamp(2.1rem, 4.3vw, 3.5rem); line-height: 1.04; }
 h2 { font-size: clamp(1.75rem, 3vw, 2.4rem); line-height: 1.1; }
-h3 { font-size: 1.25rem; line-height: 1.3; font-weight: 650; text-wrap: balance; }
+h3, h4 { font-size: 1.25rem; line-height: 1.3; font-weight: 650; text-wrap: balance; }
 a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; }
 a:hover { color: var(--violet); text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid var(--violet); outline-offset: 3px; }
@@ -86,7 +86,7 @@ button:hover, .button:hover { background: var(--violet); color: var(--white); }
 
 /* Sections */
 main > section { padding-block: 5rem; }
-#publications h2, #experience h2 { margin-bottom: 2rem; }
+#publications h2, #projects h2, #experience h2 { margin-bottom: 2rem; }
 .links { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.6rem; margin-top: 1.1rem; }
 .links a:not(.button) { font-weight: 600; }
 .pub { display: grid; grid-template-columns: 5fr 6fr; gap: 1rem 3.5rem; border-top: 2px solid var(--ink); padding-block: 1.6rem 2.6rem; }
@@ -94,8 +94,8 @@ main > section { padding-block: 5rem; }
 .pub:last-child { padding-bottom: 0; }
 
 .intentlab { background: var(--mist); }
-.intentlab-head { display: grid; grid-template-columns: 5fr 6fr; gap: 1rem 3.5rem; margin-bottom: 2.75rem; }
-.intentlab-head h2 { font-size: clamp(2.6rem, 6vw, 4.5rem); line-height: .9; }
+.intentlab-head { display: grid; grid-template-columns: 5fr 6fr; gap: 1rem 3.5rem; margin-bottom: 2.75rem; border-top: 2px solid var(--ink); padding-top: 1.6rem; }
+.intentlab-head h3 { font-size: clamp(1.4rem, 2.4vw, 1.9rem); line-height: 1.2; font-stretch: 118%; font-weight: 750; letter-spacing: -.02em; }
 .lead { font-size: 1.3rem; line-height: 1.42; }
 .intentlab img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); }
 .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 2.25rem; }

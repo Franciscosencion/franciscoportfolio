@@ -11,7 +11,7 @@
   <meta name="theme-color" content="#FFC91F">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/main.css?v=20261230">
+  <link rel="stylesheet" href="css/main.css?v=20261230b">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -21,7 +21,7 @@
     <a class="name" href="#main">Francisco Sencion</a>
     <nav aria-label="Main">
       <a href="#publications">Publications</a>
-      <a href="#intentlab">intentlab</a>
+      <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
       <a href="#experience">Experience</a>
       <a href="resume/francisco-sencion-resume.pdf">Resume</a>
@@ -84,10 +84,11 @@
     </article>
   </section>
 
-  <section class="intentlab" id="intentlab">
+  <section class="intentlab" id="projects">
     <div class="wrap">
-      <div class="intentlab-head">
-        <h2>intentlab</h2>
+      <h2>Projects</h2>
+      <div class="intentlab-head" id="intentlab">
+        <h3>intentlab</h3>
         <div>
           <p class="lead">Draw a network, declare what it should do, and get a running lab of Arista cEOS switches and Linux hosts on Kubernetes.</p>
           <p class="links">
@@ -115,7 +116,7 @@
 
       <div class="code-pair">
         <div>
-          <h3>You write the intent</h3>
+          <h4>You write the intent</h4>
 <pre tabindex="0"><code>multicast:
   l2:
     underlay_pool: 232.1.1.0/24
@@ -129,7 +130,7 @@ tenants:
          prefix: 10.10.10.0/24, gateway: 10.10.10.1}</code></pre>
         </div>
         <div>
-          <h3>intentlab writes the config</h3>
+          <h4>intentlab writes the config</h4>
 <pre tabindex="0"><code>interface Loopback10
    vrf VRF10
    ip address 10.255.10.3/32
@@ -239,6 +240,6 @@ ip igmp snooping vlan 10 querier address 10.255.10.3</code></pre>
     </p>
   </div>
 </footer>
-<script src="js/main.js?v=20261230"></script>
+<script src="js/main.js?v=20261230b"></script>
 </body>
 </html>
