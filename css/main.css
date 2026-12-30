@@ -11,7 +11,6 @@
   --ink: #14284b;
   --violet: #a3126f;
   --white: #fff;
-  --mist: #eaf0f6;
   --rule: #b9c6d6;
   --soft: #46587a;
 }
@@ -93,28 +92,12 @@ main > section { padding-block: 5rem; }
 .pub h3 { font-size: 1.5rem; line-height: 1.22; }
 .pub:last-child { padding-bottom: 0; }
 
-.intentlab { background: var(--mist); }
-.intentlab-head { display: grid; grid-template-columns: 5fr 6fr; gap: 1rem 3.5rem; margin-bottom: 2.75rem; }
-.intentlab-head h2 { font-size: clamp(2.6rem, 6vw, 4.5rem); line-height: .9; }
-.lead { font-size: 1.3rem; line-height: 1.42; }
-.intentlab img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); }
-.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 2.25rem; }
-figcaption, .after-code { color: var(--soft); margin-top: .8rem; }
-.after-code { max-width: 44rem; margin-top: 1.25rem; }
-.code-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 3rem; }
-.code-pair > div { min-width: 0; display: flex; flex-direction: column; }
-pre {
-  flex: 1; margin-top: .8rem; padding: 1.2rem 1.3rem; overflow-x: auto; background: var(--ink); color: var(--white);
-  font: 400 .875rem/1.6 ui-monospace, "Cascadia Mono", Menlo, Consolas, monospace;
-}
-code { font: inherit; }
-
 .intro { margin: .7rem 0 2rem; color: var(--soft); }
 .skills > div { display: grid; grid-template-columns: 3fr 5fr 3fr; gap: .4rem 2.5rem; padding-block: 1.15rem; border-top: 1px solid var(--rule); }
 .skills dt { font-weight: 650; }
 .proof { display: flex; flex-direction: column; align-items: flex-start; gap: .3rem; }
 
-#experience { padding-top: 0; }
+#skills, #experience { padding-top: 0; }
 .jobs { list-style: none; padding: 0; }
 .jobs li { display: grid; grid-template-columns: 3fr 5fr 3fr; gap: .3rem 2.5rem; padding-block: 1.15rem; border-top: 1px solid var(--rule); }
 .jobs h3 { font-size: inherit; line-height: inherit; }
@@ -149,7 +132,7 @@ code { font: inherit; }
 footer { background: var(--yellow); padding-block: 3.5rem; }
 
 @media (max-width: 56rem) {
-  .hero, .pub, .intentlab-head, .code-pair, .shots { grid-template-columns: minmax(0, 1fr); }
+  .hero, .pub { grid-template-columns: minmax(0, 1fr); }
   .hero { gap: 2.25rem; padding-block: 1.5rem 2.5rem; }
   .fabric { max-width: 34rem; }
   main > section { padding-block: 3.5rem; }
@@ -157,8 +140,6 @@ footer { background: var(--yellow); padding-block: 3.5rem; }
 @media (max-width: 40rem) {
   .skills > div, .jobs li { grid-template-columns: minmax(0, 1fr); }
   .proof { flex-flow: row wrap; gap: .3rem 1.4rem; }
-  .code-pair { gap: 2rem; }
-  pre { font-size: .8125rem; }
   .jobs p { grid-column: auto; }
   .bar nav { gap: 0 .95rem; }
   .bar nav a { font-size: 1rem; }

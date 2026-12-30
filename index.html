@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Francisco Sencion, network engineer</title>
-  <meta name="description" content="Francisco Sencion is a network engineer with over 10 years of experience designing, deploying and operating networks. Publications on EVPN multicast and data center design, and intentlab, an open lab platform.">
+  <meta name="description" content="Francisco Sencion is a network engineer with over 10 years of experience designing, deploying and operating networks. Publications on EVPN multicast and data center design.">
   <meta property="og:title" content="Francisco Sencion, network engineer">
-  <meta property="og:description" content="Publications on EVPN multicast and data center design, and intentlab, a lab platform for Arista cEOS.">
+  <meta property="og:description" content="Publications on EVPN multicast and data center design.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#FFC91F">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/main.css?v=20261230">
+  <link rel="stylesheet" href="css/main.css?v=20261230b">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -21,7 +21,6 @@
     <a class="name" href="#main">Francisco Sencion</a>
     <nav aria-label="Main">
       <a href="#publications">Publications</a>
-      <a href="#intentlab">intentlab</a>
       <a href="#skills">Skills</a>
       <a href="#experience">Experience</a>
       <a href="resume/francisco-sencion-resume.pdf">Resume</a>
@@ -64,10 +63,9 @@
     <article class="pub">
       <h3>Layer 2 EVPN Multicast in Modern Data Center VXLAN Fabric</h3>
       <div>
-        <p>How multicast crosses a VXLAN fabric when sources and receivers are multihomed to all-active leaf pairs, worked through on an Arista cEOS lab. The same lab ships with intentlab, so you can run it yourself.</p>
+        <p>How multicast crosses a VXLAN fabric when sources and receivers are multihomed to all-active leaf pairs, worked through on an Arista cEOS lab.</p>
         <p class="links">
           <a href="https://www.linkedin.com/pulse/layer-2-evpn-multicast-modern-data-center-vxlan-fabric-sencion-cbjgf/">Read the article</a>
-          <a href="https://github.com/Franciscosencion/intentlab/tree/main/examples/evpnmcast">Lab files</a>
         </p>
       </div>
     </article>
@@ -78,72 +76,9 @@
         <p>The continuation of the Layer 2 article: multicast between subnets, first through an external router and then inside the fabric with optimized inter-subnet multicast (OISM, RFC 9625).</p>
         <p class="links">
           <a href="https://www.linkedin.com/pulse/layer-3-evpn-multicast-modern-data-center-vxlan-fabrics-sencion-xt9lf/">Read the article</a>
-          <a href="https://github.com/Franciscosencion/intentlab/tree/main/examples/evpnoism">Lab files</a>
         </p>
       </div>
     </article>
-  </section>
-
-  <section class="intentlab" id="intentlab">
-    <div class="wrap">
-      <div class="intentlab-head">
-        <h2>intentlab</h2>
-        <div>
-          <p class="lead">Draw a network, declare what it should do, and get a running lab of Arista cEOS switches and Linux hosts on Kubernetes.</p>
-          <p class="links">
-            <a class="button" href="https://github.com/Franciscosencion/intentlab">View intentlab on GitHub</a>
-            <a href="https://github.com/Franciscosencion/intentlab/blob/main/docs/INSTALL.md">Install guide</a>
-            <a href="https://github.com/Franciscosencion/intentlab/blob/main/docs/ARCHITECTURE.md">Architecture</a>
-          </p>
-        </div>
-      </div>
-
-      <figure>
-        <img src="img/intentlab-topology.webp" width="1440" height="860" loading="lazy" alt="intentlab's Topology tab: two spines, four leaves and three hosts, with the interface name at both ends of every link. Below the map, two terminals side by side show the VXLAN and MLAG configuration of one leaf and the EVPN Ethernet Segment of another">
-        <figcaption>The topology with two terminals open, one on an MLAG leaf and one on a leaf with EVPN multihoming. Screenshots from the simulated runtime, with the configuration intentlab generated.</figcaption>
-      </figure>
-      <div class="shots">
-        <figure>
-          <img src="img/intentlab-design.webp" width="1120" height="720" loading="lazy" alt="intentlab's Design tab: the same fabric on a canvas, with devices to add on the left and the name, role and links of the selected leaf on the right">
-          <figcaption>Draw the network: devices, roles and links.</figcaption>
-        </figure>
-        <figure>
-          <img src="img/intentlab-ticket.webp" width="1120" height="720" loading="lazy" alt="A troubleshooting ticket above the topology in the dark theme: an application team sees timeouts between two hosts, with a first hint and a button to check the fix">
-          <figcaption>Train on it: deploy a lab with a hidden fault and solve the ticket.</figcaption>
-        </figure>
-      </div>
-
-      <div class="code-pair">
-        <div>
-          <h3>You write the intent</h3>
-<pre tabindex="0"><code>multicast:
-  l2:
-    underlay_pool: 232.1.1.0/24
-tenants:
-  - name: VRF10
-    l3vni: 10
-    multicast:
-      loopback_pool: 10.255.10.0/27
-    networks:
-      - {name: vlan10, vlan: 10, l2vni: 10010,
-         prefix: 10.10.10.0/24, gateway: 10.10.10.1}</code></pre>
-        </div>
-        <div>
-          <h3>intentlab writes the config</h3>
-<pre tabindex="0"><code>interface Loopback10
-   vrf VRF10
-   ip address 10.255.10.3/32
-!
-interface Vxlan1
-   vxlan vlan 10 vni 10010
-   vxlan vlan 10 multicast group 232.1.1.10
-!
-ip igmp snooping vlan 10 querier
-ip igmp snooping vlan 10 querier address 10.255.10.3</code></pre>
-        </div>
-      </div>
-      <p class="after-code">Excerpts from the <a href="https://github.com/Franciscosencion/intentlab/tree/main/examples/evpnmcast">evpnmcast example</a>, config from leaf lf01. intentlab also allocates the addresses and AS numbers, and covers EVPN multihoming, MLAG, Layer 3 multicast (OISM), and branch and campus sites.</p>
-    </div>
   </section>
 
   <section class="wrap" id="skills">
@@ -153,7 +88,7 @@ ip igmp snooping vlan 10 querier address 10.255.10.3</code></pre>
       <div>
         <dt>Data center fabrics</dt>
         <dd>EVPN-VXLAN, spine-leaf design, eBGP underlays, EVPN multihoming, MLAG, capacity and failure analysis</dd>
-        <dd class="proof"><a href="https://www.linkedin.com/pulse/data-center-network-design-method-principles-naming-francisco-sencion-vsqgf/">Data center design article</a><a href="https://github.com/Franciscosencion/intentlab/tree/main/examples/evpnmix">MLAG and multihoming lab</a></dd>
+        <dd class="proof"><a href="https://www.linkedin.com/pulse/data-center-network-design-method-principles-naming-francisco-sencion-vsqgf/">Data center design article</a></dd>
       </div>
       <div>
         <dt>Multicast</dt>
@@ -163,7 +98,6 @@ ip igmp snooping vlan 10 querier address 10.255.10.3</code></pre>
       <div>
         <dt>Routing, WAN and campus</dt>
         <dd>BGP, OSPF, EIGRP, MPLS L3VPN, MPLS TE, SD-WAN, DMVPN, GETVPN, IPsec, VRRP</dd>
-        <dd class="proof"><a href="https://github.com/Franciscosencion/intentlab/tree/main/examples/campus-iedub01">Campus lab</a><a href="https://github.com/Franciscosencion/intentlab/tree/main/examples/branch-ieork01">Branch lab</a></dd>
       </div>
       <div>
         <dt>Network automation</dt>
@@ -173,12 +107,10 @@ ip igmp snooping vlan 10 querier address 10.255.10.3</code></pre>
       <div>
         <dt>Labs and platforms</dt>
         <dd>Arista EOS and cEOS, Cisco, Juniper Junos, containerlab, Clabernetes, Kubernetes, Docker, Linux</dd>
-        <dd class="proof"><a href="#intentlab">intentlab</a></dd>
       </div>
       <div>
         <dt>Software</dt>
         <dd>Python, JavaScript, Django, HTML, CSS, PostgreSQL, MySQL</dd>
-        <dd class="proof"><a href="https://github.com/Franciscosencion/intentlab/tree/main/intentlab">intentlab source</a></dd>
       </div>
       <div>
         <dt>Cloud and load balancing</dt>
@@ -239,6 +171,6 @@ ip igmp snooping vlan 10 querier address 10.255.10.3</code></pre>
     </p>
   </div>
 </footer>
-<script src="js/main.js?v=20261230"></script>
+<script src="js/main.js?v=20261230b"></script>
 </body>
 </html>
